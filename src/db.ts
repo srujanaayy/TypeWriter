@@ -23,13 +23,12 @@ export const db = new TypewriterDatabase();
 const createId = () => crypto.randomUUID();
 
 export async function initializeWorkspace(): Promise<void> {
-  if ((await db.books.count()) > 0) return;
-
   const bookId = createId();
   const documentId = createId();
   const now = Date.now();
 
   await db.transaction("rw", db.books, db.documents, db.scenes, db.characters, async () => {
+    if ((await db.books.count()) > 0) return;
     await db.books.add({
       id: bookId,
       title: "The Last Quiet Place",
@@ -43,6 +42,7 @@ export async function initializeWorkspace(): Promise<void> {
     await db.documents.add({
       id: documentId,
       bookId,
+      order: 0,
       title: "Chapter one",
       content:
         "The house at the end of Alder Street had been empty for eleven years.\n\nMara knew because she had counted. Every summer, on the day the lilacs came back, she walked past the iron gate and added another year to the small list she kept in the pocket of her coat.\n\nThis year, the front door was open.\n\nShe stopped on the sidewalk. The morning was all soft rain and the smell of wet stone. Somewhere behind her, a bus sighed at the corner and moved on without her.\n\nA light flickered in the upstairs window.\n\nMara took one step toward the gate.",

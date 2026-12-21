@@ -12,6 +12,7 @@ export interface Book {
 export interface ManuscriptDocument {
   id: string;
   bookId: string;
+  order: number;
   title: string;
   content: string;
   cursorPosition: number;
