@@ -7,6 +7,7 @@ export interface Book {
   lastDocumentId: string;
   updatedAt: number;
   archived: boolean;
+  plotThreads: PlotThread[];
 }
 
 export interface ManuscriptDocument {
@@ -29,6 +30,18 @@ export interface Scene {
   order: number;
   pov: string;
   color: string;
+  threadIds: string[];
+  characterIds: string[];
+  location: string;
+  timeline: string;
+  purpose: string;
+}
+
+export interface PlotThread {
+  id: string;
+  title: string;
+  description: string;
+  color: string;
 }
 
 export interface Character {
@@ -38,5 +51,6 @@ export interface Character {
   role: string;
   description: string;
   arc: string;
+  relationships: string;
   color: string;
 }

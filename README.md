@@ -22,7 +22,8 @@ npm run preview
 - Multiple chapters per book, with the last-opened chapter remembered
 - Autosave to IndexedDB, plus manual save with `⌘S` / `Ctrl+S`
 - Word and character counts, editable draft goal, and Markdown / plain-text export
-- Planning board with draggable scenes, acts, and editable character cards
-- Optional typewriter sounds and a responsive, paper-inspired writing view
+- Planning board, story timeline, editable plotlines, and character arcs/relationships
+- Scene cards with setting, chronology, POV, purpose, cast, and plotline links
+- Optional typewriter sounds (on/off), subtle delayed ink rendering, and bottom-anchored typing
 
 All book content is stored in this browser on this device. No account or server is used. Clearing browser site data will remove locally stored projects.
