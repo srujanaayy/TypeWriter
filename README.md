@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Typewriter
 
 A quiet, local-first writing room for book projects. Write in a distraction-free manuscript view, keep chapters organized, and shape a story with a scene board and character notes.
@@ -27,3 +28,7 @@ npm run preview
 - Optional typewriter sounds (on/off), subtle delayed ink rendering, and bottom-anchored typing
 
 All book content is stored in this browser on this device. No account or server is used. Clearing browser site data will remove locally stored projects.
+
+# TypeWriter
+Novel Planning and Writing with a typewriter experience
+
